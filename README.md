@@ -150,9 +150,9 @@ Images can't cross the terminal. On macOS, `clip-img <host>` uploads the clipboa
 
 ### Plugins
 
-tpm, tmux-sensible, tmux-yank, tmux-remux (save/restore + undo), tmux-pain-control, tmux-menus, treemux, tmux-canopy (sidebar + agent monitor; needs bash 4.4+ and fzf)
+tpm, tmux-sensible, tmux-yank, tmux-pain-control, tmux-menus, treemux, tmux-canopy (sidebar + agent monitor; needs bash 4.4+ and fzf)
 
-tmux-remux snapshots on structural changes (new/closed session, window or split, detach) and auto-restores once when the tmux server starts. tmux older than 3.8 has no periodic save of its own, so the status bar runs one every `status-interval` (5s) while a client is attached. remux ignores a resize or directory change made within 30s of its last save, so a pane closed sooner than that after one reopens with the earlier state.
+tmux-remux is configured but disabled: with tmux 3.5a its saves fail (the format output escapes its field separator), so there is no session save/restore or `prefix+u` undo. When enabled, it snapshots on structural changes (new/closed session, window or split, detach) and auto-restores once when the tmux server starts. tmux older than 3.8 has no periodic save of its own, so the status bar runs one every `status-interval` (5s) while a client is attached. remux ignores a resize or directory change made within 30s of its last save, so a pane closed sooner than that after one reopens with the earlier state.
 
 ## Shell aliases
 
