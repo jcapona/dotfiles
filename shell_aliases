@@ -94,3 +94,11 @@ build_for() {
 #   fi
 #   trap 'printf "\033]111\007"' EXIT   # repaint default bg on clean logout
 # fi
+
+# Swallow focus in/out codes (ESC[I / ESC[O). An app that enables focus
+# reporting and dies without disabling it leaves them aimed at the prompt,
+# where zsh beeps on every tmux window switch.
+_ignore_focus_event() { :; }
+zle -N _ignore_focus_event
+bindkey '^[[I' _ignore_focus_event
+bindkey '^[[O' _ignore_focus_event
