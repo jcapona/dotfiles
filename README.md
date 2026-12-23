@@ -61,6 +61,9 @@ Implies `--local`, so it always syncs from this checkout.
 | `<Space><Tab>` | List buffers |
 | `<Space>fh` | Help tags |
 | `<Space>e` | Toggle file explorer (Neo-tree) |
+| `<C-d>` / `<C-u>` | Half-page down / up, cursor kept centred |
+| `<C-k>` / `<C-j>` | Next / previous quickfix item |
+| `<Space>k` / `<Space>j` | Next / previous location-list item |
 
 ### Editing
 
@@ -70,6 +73,9 @@ Implies `--local`, so it always syncs from this checkout.
 | `<Space>f` | Format buffer |
 | `<C-s>` | Replace word under cursor / visual selection |
 | `K` / `J` | Move visual block up / down |
+| `J` | Join lines, cursor stays put (normal) |
+| `<C-c>` | Esc (insert) |
+| `Q` | Disabled |
 | `<Space>u` | Toggle undo tree |
 
 ### LSP
@@ -87,6 +93,7 @@ Implies `--local`, so it always syncs from this checkout.
 | `<F3>` | Format (async) |
 | `<F4>` | Code actions |
 | `<C-Space>` | Trigger completion |
+| `<C-u>` / `<C-d>` | Scroll completion docs (in the completion menu) |
 
 ### Buffers
 
@@ -110,11 +117,13 @@ Implies `--local`, so it always syncs from this checkout.
 | `<Space>s` / `<Space>S` | Skip next / previous match |
 | `<Space>A` | Add cursors to all matches |
 | `<Space>x` | Delete current cursor |
+| `<Left>` / `<Right>` | Rotate the main cursor |
+| `<Space>gv` | Restore cleared cursors |
 | `<Esc>` | Toggle / clear multicursors |
 
 ### Plugins
 
-lsp-zero, nvim-cmp, Mason, Treesitter, Telescope, Neo-tree, barbar, lualine, gitsigns, multicursor, undotree, todo-comments, alpha (dashboard), tokyonight theme
+lsp-zero, nvim-cmp, Mason, Treesitter, Telescope, Neo-tree, barbar, lualine, gitsigns, multicursor, undotree, todo-comments, alpha (dashboard), nvim-lastplace (reopen at last position), automkdir (create missing dirs on save), tokyonight theme (rose-pine installed as an alternate)
 
 ### LSP servers
 
